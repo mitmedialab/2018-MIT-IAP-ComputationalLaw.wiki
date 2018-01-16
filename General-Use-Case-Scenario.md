@@ -1,8 +1,6 @@
 # General Use Case Scenario
 
-[![The Utility of Auditability](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=jMCXhQKnPpU)
 
-https://www.youtube.com/watch?v=jMCXhQKnPpU
 
 
 [![The Utility of Auditability](https://img.youtube.com/vi/jMCXhQKnPpU/0.jpg)](https://www.youtube.com/watch?v=jMCXhQKnPpU "Everything Is AWESOME")

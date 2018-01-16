@@ -33,3 +33,10 @@ Download for iOS/Android at your friendly local app store.
 * https://domchristie.github.io/turndown
 * https://www.browserling.com/tools/html-to-markdown
 * Message thread with tools galore: https://talk.commonmark.org/t/is-a-reverse-conversion-html-to-markdown-possible/899/14
+
+## GitHub Pages
+
+* https://pages.github.com/
+* Point your domain name entry at your registrar's settings site to the following "A Name" DNS addresses:
+  - 192.30.252.153
+  - 192.30.252.154

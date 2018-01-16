@@ -1,8 +1,14 @@
 # General Use Case Scenario
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jMCXhQKnPpU?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+[![The Utility of Auditability](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=jMCXhQKnPpU)
 
 https://www.youtube.com/watch?v=jMCXhQKnPpU
+
+
+[![The Utility of Auditability](https://img.youtube.com/vi/jMCXhQKnPpU/0.jpg)](https://www.youtube.com/watch?v=jMCXhQKnPpU "Everything Is AWESOME")
+
+
+-----
 
 The following graphic provides an overview of how the different building blocks of the Computational Law course fit together in practice. Speakers will provide different pieces of expertise and throughout the class we will put all of the pieces together. 
 

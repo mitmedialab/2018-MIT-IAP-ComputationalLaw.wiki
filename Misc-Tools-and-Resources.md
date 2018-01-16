@@ -1,5 +1,17 @@
 # General Tools and Resources
 
+## Telegram App
+
+* Service Site: [Telegram.me](http://telegram.me)
+
+This is the platform service we will use to stay in contact and for live chat during the week of classes.
+
+Download for iOS or Android at your friendly local app store.
+
+* Register using your mobile phone number (this is how you get your token)
+* In the settings, be sure to create a user name and add a photo or other image so we can quickly spot you (or at least your avatar).
+
+
 ## Making Diagrams
 
 * General use case and other diagrams: https://www.draw.io

@@ -1,4 +1,4 @@
-General Use Case Scenario
+# General Use Case Scenario
 
 The following graphic provides an overview of how the different building blocks of the Computational Law course fit together in practice. Speakers will provide different pieces of expertise and throughout the class we will put all of the pieces together. 
 

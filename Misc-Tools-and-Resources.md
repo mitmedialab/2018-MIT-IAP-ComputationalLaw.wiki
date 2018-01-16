@@ -1,16 +1,18 @@
 # General Tools and Resources
 
-## Telegram App
+## Telegram Group Chat
 
-* Service Site: [Telegram.org](http://telegram.org)
+* Service Site: [telegram.org](http://telegram.org)
 
-This is the platform we will use to stay in contact and for live chat during the week of classes.
+This is how we stay in contact during the week of classes.
 
 Download for iOS/Android at your friendly local app store.
 
 * Register using your mobile phone number (this is how you get your token)
-* In the settings, be sure to create a user name and add a photo or other image so we can quickly spot you (or at least your avatar).
-* Join us at https://t.me/joinchat/BmkgEUl1cVtrasD8xWkO_w
+* In the settings, be sure to create an @user name and add a photo or other image so we can quickly spot you (or at least your avatar).
+* Join at https://t.me/joinchat/BmkgEUl1cVtrasD8xWkO_w
+* Turn off notifications 
+* Introduce yourself (name/affiliation, quick description of your background and interest, and, optionally, a use case/scenario you would like to discuss in class)
 
 ## Making Diagrams
 

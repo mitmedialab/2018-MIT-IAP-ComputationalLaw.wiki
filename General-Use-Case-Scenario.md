@@ -1,5 +1,9 @@
 # General Use Case Scenario
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jMCXhQKnPpU?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+
+https://www.youtube.com/watch?v=jMCXhQKnPpU
+
 The following graphic provides an overview of how the different building blocks of the Computational Law course fit together in practice. Speakers will provide different pieces of expertise and throughout the class we will put all of the pieces together. 
 
 ![scenario](https://user-images.githubusercontent.com/10615650/34971767-ca687b64-fa4a-11e7-97da-9232ff889e5a.png)

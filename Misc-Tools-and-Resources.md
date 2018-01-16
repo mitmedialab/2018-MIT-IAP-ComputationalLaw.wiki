@@ -2,7 +2,7 @@
 
 ## Telegram App
 
-* Service Site: [Telegram.me](http://telegram.me)
+* Service Site: [Telegram.org](http://telegram.org)
 
 This is the platform we will use to stay in contact and for live chat during the week of classes.
 

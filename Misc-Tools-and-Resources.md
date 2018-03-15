@@ -22,7 +22,8 @@ Download for iOS/Android at your friendly local app store.
 
 **Swimlane Diagrams**
 
-* Data-driven swimlane diagrams: https://www.websequencediagrams.com
+* Simple data-driven swimlane diagrams: https://swimlanes.io 
+* More data-driven swimlane diagrams: https://www.websequencediagrams.com
 * For more context on the use of swim lane diagrams to describe legal use cases, see: https://github.com/mitmedialab/CoreID/tree/master/diagrams
 
 ## Using Markdown

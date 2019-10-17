@@ -1,7 +1,7 @@
 #### _War Dogs and the Utility of Auditability in Computational Law_
 [![The Utility of Auditability](https://img.youtube.com/vi/jMCXhQKnPpU/0.jpg)](https://www.youtube.com/watch?v=jMCXhQKnPpU "The Utility of Auditability")
 
-_(Click on the above image to watch the video clip)_
+> _(Click on the above image to watch the video clip)_
 
 In the procurement process for ammunition and certain other types of goods there are certain legal requirements that must be adhered to in order to remain compliant with federal and local laws. The Berry Amendment and the Buy American Act provide one such example for how the Defense Logistics Agency must insure that certain goods within a supply chain are made by American manufacturers. Unfortunately, this can be problematic in practice. There are issues, such as reboxing, relabeling the packaging materials for bullets and it is difficult to maintain an adequate level of provenance.
 
